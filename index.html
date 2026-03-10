@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiggy Clone</title>
+  <link rel="stylesheet" href="swiggy.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_circle" />
+</head>
+<body>
+  <section class="hero">
+    <img src="./assets/images/veggies-new.avif" alt="left banner" class="hero-side left" />
+    <img src="./assets/images/sushi-replace.avif" alt="right banner" class="hero-side right" />
+    <div class="container hero-wrap">
+      <header class="hero-header">
+
+<div class="hamburger" onclick="toggleMenu()">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<img src="./assets/images/swiggy-logo.png" class="logo">
+
+<nav class="hero-links">
+<a href="#">Swiggy Corporate</a>
+<a href="#">Partner with us</a>
+<a href="#" class="app-btn">Get the App ↗</a>
+
+</nav>
+
+</header>
+
+      <div class="hero-content">
+        <h1>Order food & groceries. Discover best restaurants. Swiggy it!</h1>
+        <div class="search-wrap">
+          <div class="search-box">
+            <img src="./assets/images/location_on_40dp_ea3323_fill0_wght400_grad0_opsz40.png" alt="location" />
+            <input type="text" value="C4MH+3RH, Mukarampura..." />
+          </div>
+          <div class="search-box">
+            <img src="./assets/images/search_40dp_000000_fill0_wght400_grad0_opsz40.png" alt="search" />
+            <input type="text" placeholder="Search for restaurant, item or more" />
+          </div>
+        </div>
+        <div class="service-cards top-fold-cards">
+          <a href="#"><img src="./assets/images/food-bu.avif" alt="Food delivery" /></a>
+          <a href="#"><img src="./assets/images/im-bu.avif" alt="Instamart" /></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section options-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Order our best food options</h2>
+          <div class="controls">
+            <button class="arrow arrow-muted" onclick="slideById('mindSlider', -1)">&#8592;</button>
+            <button class="arrow" onclick="slideById('mindSlider', 1)">&#8594;</button>
+          </div>
+        </div>
+        <div class="mind-slider" id="mindSlider">
+          <a class="mind-item" href="#"><img src="./assets/images/biryani.avif" alt="Biryani" /><p>Biryani</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/south-indian.avif" alt="South Indian" /><p>South Indian</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/pizza.jpg" alt="Pizza" /><p>Pizza</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/shawarma.avif" alt="Shawarma" /><p>Shawarma</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/cake.avif" alt="Cake" /><p>Cake</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/noodles.avif" alt="Chinese" /><p>Chinese</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/ice-cream.png" alt="Desserts" /><p>Desserts</p></a>
+         
+          <a class="mind-item" href="#"><img src="./assets/images/burger2.png" alt="Sandwich" /><p>Sandwich</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/juices.avif" alt="Juice" /><p>Juice</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/pastry.png" alt="Pastry" /><p>Pastry</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/momo.avif" alt="Momo" /><p>Momo</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/pav-bhaji.avif" alt="Pav Bhaji" /><p>Pav Bhaji</p></a>
+          <a class="mind-item" href="#"><img src="./assets/images/rolls.avif" alt="Rolls" /><p>Rolls</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section options-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop groceries on Instamart</h2>
+          <div class="controls">
+            <button class="arrow arrow-muted" onclick="slideById('instaSlider', -1)">&#8592;</button>
+            <button class="arrow" onclick="slideById('instaSlider', 1)">&#8594;</button>
+          </div>
+        </div>
+        <div class="insta-slider" id="instaSlider">
+          <div class="insta-item"><img src="./assets/images/vegetables.avif" alt="Fresh Vegetables" /><p>Fresh Vegetables</p></div>
+          <div class="insta-item"><img src="./assets/images/fruits.avif" alt="Fresh Fruits" /><p>Fresh Fruits</p></div>
+          <div class="insta-item"><img src="./assets/images/dairy.avif" alt="Dairy" /><p>Dairy, Bread and Eggs</p></div>
+          <div class="insta-item"><img src="./assets/images/atta.avif" alt="Atta" /><p>Rice, Atta and Dals</p></div>
+          <div class="insta-item"><img src="./assets/images/masala.avif" alt="Masala" /><p>Masalas and Dry Fruits</p></div>
+          <div class="insta-item"><img src="./assets/images/oils.avif" alt="Oils" /><p>Oils and Ghee</p></div>
+          <div class="insta-item"><img src="./assets/images/munchies.avif" alt="Munchies" /><p>Munchies</p></div>
+          <div class="insta-item"><img src="./assets/images/sweet.avif" alt="Sweet" /><p>Sweet Tooth</p></div>
+          <div class="insta-item"><img src="./assets/images/juices.avif" alt="Juices" /><p>Cold Drinks and Juices</p></div>
+          <div class="insta-item"><img src="./assets/images/biscuits.png" alt="Biscuits" /><p>Biscuits and Cakes</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Top restaurant chains in Bengaluru</h2>
+          <div class="controls">
+            <button class="arrow" onclick="slideById('restSlider', -1)">&#8592;</button>
+            <button class="arrow" onclick="slideById('restSlider', 1)">&#8594;</button>
+          </div>
+        </div>
+        <div class="rest-slider" id="restSlider">
+          <article class="rest-card"><img src="./assets/images/pizza.jpg" alt="Pizza Hub" /><h3>Pizza Hub</h3><p>4.3 • 30-35 mins</p><span>Pizzas, Fast Food</span></article>
+          <article class="rest-card"><img src="./assets/images/chinese.avif" alt="Wok Town" /><h3>Wok Town</h3><p>4.4 • 25-30 mins</p><span>Chinese, Noodles</span></article>
+          <article class="rest-card"><img src="./assets/images/burger2.png" alt="Burger Co" /><h3>Burger Co</h3><p>4.2 • 20-25 mins</p><span>Burger, Beverages</span></article>
+          <article class="rest-card"><img src="./assets/images/shawarma.avif" alt="Arabian Bowl" /><h3>Arabian Bowl</h3><p>4.5 • 30-40 mins</p><span>Shawarma, Rolls</span></article>
+          <article class="rest-card"><img src="./assets/images/dosa.avif" alt="Dosa Street" /><h3>Dosa Street</h3><p>4.1 • 20-30 mins</p><span>South Indian</span></article>
+          <article class="rest-card"><img src="./assets/images/momo.avif" alt="Momo Nation" /><h3>Momo Nation</h3><p>4.3 • 25-30 mins</p><span>Momos, Chinese</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Restaurants with online food delivery in Bengaluru</h2>
+        <div class="chips">
+          <button>Filter</button>
+          <button>Sort By</button>
+          <button>Fast Delivery</button>
+          <button>Ratings 4.0+</button>
+          <button>Pure Veg</button>
+          <button>Offers</button>
+          <button>Rs. 300-Rs. 600</button>
+        </div>
+        <div class="delivery-grid">
+          <article class="delivery-card"><img src="./assets/images/pizza.jpg" alt="Pizza Hut" /><h3>Pizza Hut</h3><p>4.3 • 30-35 mins</p><span>Pizza, Pasta</span></article>
+          <article class="delivery-card"><img src="./assets/images/biryani.avif" alt="Biryani House" /><h3>Biryani House</h3><p>4.4 • 28-33 mins</p><span>Biryani, North Indian</span></article>
+          <article class="delivery-card"><img src="./assets/images/burger2.png" alt="Burger Club" /><h3>Burger Club</h3><p>4.2 • 20-25 mins</p><span>Burger, Fries</span></article>
+          <article class="delivery-card"><img src="./assets/images/rolls.avif" alt="Rolls Point" /><h3>Rolls Point</h3><p>4.1 • 25-30 mins</p><span>Rolls, Snacks</span></article>
+          <article class="delivery-card"><img src="./assets/images/paratha.avif" alt="Paratha Junction" /><h3>Paratha Junction</h3><p>4.0 • 25-35 mins</p><span>Paratha, North Indian</span></article>
+          <article class="delivery-card"><img src="./assets/images/chinese.avif" alt="Chopsticks" /><h3>Chopsticks</h3><p>4.3 • 30-35 mins</p><span>Chinese, Asian</span></article>
+          <article class="delivery-card"><img src="./assets/images/idli.avif" alt="Idli Adda" /><h3>Idli Adda</h3><p>4.2 • 18-24 mins</p><span>Idli, Breakfast</span></article>
+          <article class="delivery-card"><img src="./assets/images/noodles.avif" alt="Noodle House" /><h3>Noodle House</h3><p>4.1 • 24-31 mins</p><span>Noodles, Chinese</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <img src="./assets/images/swiggy-logo.png" alt="Swiggy" />
+      <div class="footer-cols">
+        <div><h4>Company</h4><a href="#">About Us</a><a href="#">Swiggy Corporate</a><a href="#">Careers</a></div>
+        <div><h4>Contact us</h4><a href="#">Help & Support</a><a href="#">Partner with us</a><a href="#">Ride with us</a></div>
+        <div><h4>Legal</h4><a href="#">Terms & Conditions</a><a href="#">Cookie Policy</a><a href="#">Privacy Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function slideById(id, dir) {
+      const el = document.getElementById(id);
+      el.scrollBy({ left: dir * 320, behavior: "smooth" });
+    }
+    function toggleMenu(){
+  document.querySelector(".hero-links").classList.toggle("active");
+}
+
+  </script>
+</body>
+</html>
